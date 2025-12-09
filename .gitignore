@@ -120,5 +120,6 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
-
+image
+jenkinsfile
 # End of #Node

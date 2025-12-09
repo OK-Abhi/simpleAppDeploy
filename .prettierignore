@@ -1,0 +1,19 @@
+**/.git
+**/.svn
+**/.hg
+**/node_modules
+**.env
+
+# Ignore artifacts:
+build/
+coverage/
+./dist
+
+keys/
+logs/
+*.md
+/.vscode
+
+*.env
+.env
+.env.*

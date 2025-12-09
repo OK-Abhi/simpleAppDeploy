@@ -1,0 +1,18 @@
+.vscode/ 
+
+node_modules/
+
+# Build products
+build/
+dist/
+tools/
+
+types.ts
+
+.prettierrc
+eslint.config.js
+package.json
+package-lock.json
+README.md
+tsconfig.build.json
+tsconfig.json
